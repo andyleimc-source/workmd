@@ -1,3 +1,5 @@
+> **本仓库已停止维护（2026-12）**，并入 [orca-kit](https://github.com/andyleimc-source/orca-kit)：两个 Bot 加一个会自己长的工作目录（项目任务、实体表、按岗位的职业包，销售包即原 salesmd 的客户管理）。新用户请直接用 orca-kit。
+
 # workmd
 
 **用纯 markdown + git 管理你的全部工作。人能读,AI 能写,没有数据库、没有 API、没有私有格式。**
